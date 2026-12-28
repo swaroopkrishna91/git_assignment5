@@ -1,0 +1,500 @@
+   29  cat config 
+   30  cd logs/
+   31  ls
+   32  cd refs/
+   33  ls
+   34  ls -al
+   35  cd heads/main 
+   36  ls
+   37  cd heads/
+   38  ls
+   39  cd main
+   40  cat main
+   41  clear
+   42  cd..
+   43  cd ..
+   44  cd ..
+   45  cd /d/Git\ Learning/
+   46  ls
+   47  cd gitmadeeasy/
+   48  ls
+   49  cd Test/
+   50  ls
+   51  clear
+   52  git reset HEAD~1
+   53  git log
+   54  git log -online
+   55  git log -oneline
+   56  git show  -_oneline
+   57  git log --online
+   58  git log --help
+   59  git push
+   60  git branch
+   61  git push main
+   62  git push origin main
+   63  clear
+   64  git branch
+   65  git push 
+   66  git branch -D master
+   67  git push --set-upstream origin main
+   68  ls -al
+   69  git checkout branch_1
+   70  git switch branch_1
+   71  git branch branch_1
+   72  git switch branch_1 
+   73  touch t{1..4}.txt
+   74  ls
+   75  git switch main
+   76  ls -al
+   77  git status 
+   78  git switch branch_1
+   79  git switch main
+   80  git status
+   81  git log --online --graph
+   82  git log --oneline --graph
+   83  git branch
+   84  git switch branch_1
+   85  git log --oneline --graph
+   86  cat t1.txt
+   87  vi t1.txt
+   88  ls
+   89  vi t1.txt
+   90  git add .
+   91  git status
+   92  git commit -m "Details added"
+   93  git log --online --graph
+   94  git log --oneline --graph
+   95  git log --graph
+   96  git log --graph --oneline
+   97  git log --graph --oneline --all
+   98  git switch main 
+   99  git log --graph --oneline --all
+  100  code .
+  101  ls -all
+  102  git switch branch_1
+  103  ls -all
+  104  git log --graph --oneline --all
+  105  git switch main 
+  106  git log --graph --oneline --all
+  107  vi test.txt 
+  108  git add .
+  109  git commit -m "NL"
+  110  git log --graph --oneline --all
+  111  git commit -m "NL"
+  112  git switch branch_1
+  113  git log --graph --oneline --all
+  114  git add .
+  115   git commit -m "t2 text"
+  116  git log --graph --oneline --all
+  117  git switch main
+  118  git log --graph --oneline --all
+  119  git add . && git commit -m ""
+  120  git add . && git commit -m "2nd Liune"
+  121  git log --graph --oneline --all
+  122  git switch branch_1
+  123  git add . && git commit -m "2nd Liune"
+  124  git status
+  125  git log --online --graph
+  126  git log --graph --oneline --all
+  127  git switch main
+  128  git log --graph --oneline --all
+  129  git status
+  130  git add . && git commit -m "New Line"
+  131  git log --graph --oneline --all
+  132  git merge dev main
+  133  git merge dev
+  134  git merge branch_1 
+  135  git merge branch_1 
+  136  git log --graph --oneline --all
+  137  git push
+  138  git merge branch_1 
+  139  git add .
+  140  git commit -m "2-1 Line"
+  141  git add . && git commit -m "New Line"
+  142  git add . && git commit -m "3rd Line"
+  143  git log --graph --oneline --all
+  144  git merge dev main
+  145  git switch main
+  146  git log --graph --oneline --all
+  147  git merge branch_1 
+  148  git switch branch_1
+  149  git add .
+  150  git add . && git commit -m "4th Line"
+  151  git add . && git commit -m "6th line"
+  152  git log --graph --oneline --all
+  153  git switch main
+  154  git merge --squash branch_1
+  155  git log --graph --oneline --all
+  156  git merge --squash branch_1
+  157  git switch branch_1
+  158  git log --graph --oneline --all
+  159  git branch
+  160  git switch branch_1
+  161  git log --graph --oneline --all
+  162  git push
+  163  git switch main
+  164  git push
+  165  ls -all
+  166  ls -alh
+  167  cd .
+  168  ls
+  169  cd ./
+  170  ls -al
+  171  history
+  172  pwd
+  173  pwd
+  174  git status
+  175  git log --oneline --graph
+  176  ftp://10.0.0.90:2221
+  177  git status
+  178  git log --oneline --all
+  179  git show name-only 869cfa7
+  180  git cat-file -p f97327c
+  181  git show --name-status f97327c
+  182  mkdir Assignment_1
+  183  cd Assignment_1/
+  184  ls
+  185  touch Code.txt Log.txt Output.txt
+  186  ls
+  187  git init
+  188  git add Code.txt Output.txt 
+  189  git status 
+  190  git commit -m "Added Code.txt and Output.txt"
+  191  git branch
+  192  git branch -M master
+  193  git branch
+  194  git remote add origin https://github.com/swaroopkrishna91/Assignment_1.git
+  195  git push -u origin master
+  196  history >> Commands.txt
+  197  ls 
+  198  cat Commands.txt 
+  199  history 14 >> Commands.txt
+  200  cat Commands.txt 
+  201  history 14
+  202  history 14 > Commands.txt 
+  203  ls 
+  204  cat Commands.txt 
+  205  history 18 > Commands.txt 
+  206  history 18 > Commands.txt 
+  207  cat Commands.txt 
+  208  history 22 > Commands.txt 
+  209  cat Commands.txt 
+  210  history 29 > Commands.txt 
+  211  cat Commands.txt 
+  212  vi Commands.txt 
+  213  cat Commands.txt 
+  214  git add Commands.txt 
+  215  git status
+  216  git commit -m "Assignment Commands"
+  217  git push
+  218  cd ..
+  219  mkdir Assignment 2 – Branching and Git Stash
+  220  cd Assignment 2/
+  221  rm -rmd Assignment 2 – Branching and Git Stash
+  222  rm -r Assignment 2 –
+  223  ls
+  224  mkdir Assignment_2
+  225  cd Assignment_2/
+  226  ls
+  227  git init
+  228  git branch
+  229  git branch -M master
+  230  git branch
+  231  touch feature1.txt feature2.txt
+  232  git branch develop
+  233  git switch develop
+  234  git switch -c develop
+  235  git branch
+  236  git branch -a
+  237  git status
+  238  git switch -c feature1
+  239  git switch -c feature2
+  240  git switch develop
+  241  ls -all
+  242  git branhc
+  243  git branch
+  244  git branch -=a
+  245  git branch -a
+  246  code .
+  247  git switch develop
+  248  git checkout develop
+  249  git switch master
+  250  git switch -c master
+  251  git switch --all
+  252  git branch
+  253  git add .
+  254  git init
+  255  git status
+  256  git branch
+  257  git commit -m "New Files"
+  258  git branch
+  259  git switch -c develop
+  260  git switch -c feature1
+  261  git switch -c feature2
+  262  git branch
+  263  git checkout develop 
+  264  touch develop.txt
+  265  git status 
+  266  git stash
+  267  git status
+  268  git status -u
+  269  git stash -u
+  270  git status 
+  271  git checkout feature1
+  272  touch new.txt
+  273  git add new.txt && git commit -m "New.txt Added"
+  274  git checkout develop
+  275  git stash apply
+  276  history 
+  277  git init
+  278  git status
+  279  cd Assignment_
+  280  cd Assignment_1
+  281  git status
+  282  ls
+  283  cd ..
+  284  git branch -M master
+  285  git remote add origin https://github.com/swaroopkrishna91/Git-Assignments.git
+  286  git push -u origin master
+  287  git push 
+  288  cd Assignment_
+  289  cd Assignment_1
+  290  git status
+  291  git -log
+  292  git --log
+  293  git log
+  294  git push
+  295  git --global-config
+  296  git --global
+  297  git config --global
+  298  git config 
+  299  cd..
+  300  cd.
+  301  cd
+  302  cd ..
+  303  cd /d/Git Learning/
+  304  ls -al
+  305  rm -r .git/
+  306  y
+  307  cd ..
+  308  lsa -all
+  309  ls -all
+  310  cd Assignment_
+  311  cd Assignment_1
+  312  git status
+  313  ls
+  314  git status
+  315  git add ../Assignment_2/
+  316  cd ..
+  317  git add Assignment_2
+  318  git commit -m "Assignment_2"
+  319  git push
+  320   git push --set-upstream origin master
+  321  git status
+  322  git init
+  323  mkdir Assignment_1 Assignment_2
+  324  git branch -M master
+  325  git remote add origin https://github.com/swaroopkrishna91/Git-Assignments.git
+  326  cd Assignment_1
+  327  ls
+  328  git Code.txt Commands.txt Output.txt
+  329  git add Code.txt Commands.txt Output.txt
+  330  git push
+  331      git push --set-upstream origin \master
+  332      git push --set-upstream origin master
+  333  git push --set-upstream origin master
+  334  git commit -m "New Files Added"
+  335  git push
+  336  git log
+  337  git push -u origin HEAD
+  338  git pull
+  339  ls -all
+  340  git config
+  341  git pull
+  342  rm -r .git/
+  343  cd Assignment_1
+  344  git init
+  345  git branch -M master
+  346  git remote add origin https://github.com/swaroopkrishna91/git-assignment1.git
+  347  git push
+  348  git push -u origin master
+  349  git status
+  350  git add Code.txt Commands.txt Output.txt 
+  351  git commit -m "Files Added"
+  352  git push
+  353      git push --set-upstream origin master
+  354  cd ..
+  355  cd Assignment_2
+  356  ls -all
+  357  git init
+  358  touch feature{1,2}.txt
+  359  git commi
+  360  git branch
+  361  git add .
+  362  git branch
+  363  git commit -m "Two Files Added into Master Branch"
+  364  git branchg
+  365  git branch
+  366  git branch -c develop feature1 feature2
+  367  git branch -c develop 
+  368  git switch develop 
+  369  git branch
+  370  git branch -c feature1
+  371  git branch -c feature2
+  372  touch develop.txt
+  373  git status
+  374  git stash
+  375  git status 
+  376  git stash -u
+  377  git switch feature1
+  378  touch new.txt
+  379  git status
+  380  git add . && git commit -m "new.txt added"
+  381  git switch develop
+  382  git stash apply
+  383  git add . && git commit -m "develop.txt added"
+  384  history >> Commands.txt
+  385  code .
+  386  git add . && git commit -m "Commands.txt added"
+  387  git remote add origin https://github.com/swaroopkrishna91/git-assignment2.git
+  388  git branch -M master
+  389  git push -u origin master
+  390  git branch
+  391  cd ..
+  392  cd Assignment_3
+  393  git init
+  394  git branch -c develop
+  395  git branch
+  396  git switch develop
+  397  git branch -c develop
+  398  git add . && git commit -m "Main Branch"
+  399  git branch -c develop
+  400  touch main.txt
+  401  git add . && git commit -m "Main.txt Added"
+  402  git branch -c develop
+  403  git branch -c F1
+  404  git branch -c F2
+  405  git branch
+  406  git switch develop 
+  407  touch develop
+  408  mv develop develop.txt
+  409  ls
+  410  git switch F1 
+  411  touch F1.txt
+  412  git add . && git commit -m "F1.txt Added"
+  413  git switch F2
+  414  touch F2.txt
+  415  git status
+  416  git add . && git commit -m "F2.txt Added"
+  417  git remote add origin https://github.com/swaroopkrishna91/git_asssignment3.git
+  418  git switch main
+  419  git push -u origin main
+  420  git switch develop 
+  421  git push 
+  422  git push -u origin develop
+  423  git switch F1
+  424  git push -u origin F1
+  425  git switch F1 && git push -u origin F2
+  426  git switch F2 && git push -u origin F2
+  427  git log --online
+  428  git log --oneline
+  429  git branch -D F2
+  430  git switch main
+  431  git branch -D F2
+  432  git push origin --delete F2
+  433  history > commands.txt
+  434  cod e.
+  435  cd ..
+  436  code .
+  437  cd Assignment_3
+  438  git add . && git commit -m "Commands.txt Added"
+  439  git push
+  440  cd ..
+  441  cd Assignment_4
+  442  clear
+  443  git init
+  444  git remote add origin https://github.com/swaroopkrishna91/git_assignment4.git
+  445  touch master.txt
+  446  git add . && git commit -m "master.txt Added"
+  447  git branch -M master
+  448  git branch
+  449  git checkout public1
+  450  git branch -c public1
+  451  git branch -c public2
+  452  git branch -c private
+  453  git branch
+  454  touch public1.txt && git add . 
+  455  touch public1.txt && git add . && git commit -m "master.txt Added"
+  456  touch public1.txt && git add . && git commit -m "public1.txt Added"
+  457  git reset --soft Head-1
+  458  git reset --soft Head~1
+  459  git status
+  460  git add . && git commit -m "public1.txt Added"
+  461  git status
+  462  git log --oneline
+  463  git switch main
+  464  git switch master
+  465  git merge public1
+  466  git merge public2
+  467  git switch private
+  468  vi master.txt 
+  469  git add . && git commit -m "Master.txt Changed in Private1 Branch"
+  470  git log --oneline --graph
+  471  git log --oneline --graph --all
+  472  git switch public1
+  473  git fetch private
+  474  git merge private
+  475  git switch public2
+  476  git merge private
+  477  git switch master
+  478  git merge private
+  479  git log --oneline --graph --all
+  480  git switch public2
+  481  git log --oneline --graph --all
+  482  cat master.txt 
+  483  git switch private
+  484  git merge master
+  485  git log --oneline --graph --all
+  486  history > commands.txt
+  487  git switch master
+  488  git push
+  489  git push -u origin master
+  490  git switch public1
+  491  git push -u origin public1
+  492  git switch public2
+  493  git push -u origin public2
+  494  git switch master
+  495  git add .
+  496  git status
+  497  git add . && git commit -m "Commands.txt Added"
+  498  git push
+  499  cd Assignment_5
+  500* git add . && git commit -m "Hotfix  Changed Added"
+  501  git switch develop 
+  502  git merge release 
+  503  git branch -D hotfix 
+  504  git switch main 
+  505  git branch -c hotfix
+  506  touch urgent.py
+  507  git switch hotfix 
+  508  touch hotfix.py
+  509  git add . && git commit -m "urgent.py added"
+  510  git switch main
+  511  git branch -M master
+  512  git merge hotfix 
+  513  git switch develop 
+  514  git merge hotfix 
+  515  git switch master 
+  516  git remote add origin https://github.com/swaroopkrishna91/git_assignment5.git
+  517  git push -u origin master
+  518  git switch develop 
+  519  git push -u origin develop 
+  520  git switch feature 
+  521  git push -u origin feature 
+  522  git switch release 
+  523  git push -u origin release 
+  524  git switch hotfix 
+  525  git push -u origin hotfix  
+  526  git switch master
+  527  git log --oneline --graph --all
+  528  history > commands.txt
